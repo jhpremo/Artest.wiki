@@ -1,7 +1,11 @@
 Welcome to the wiki for Artest a art history themed website clone of Quizlet!
 
 [Feature List](https://github.com/jhpremo/Artest/wiki/Feature-List)
+
 [User Stories](https://github.com/jhpremo/Artest/wiki/User-Stories)
+
 [Database Schema](https://github.com/jhpremo/Artest/wiki/Database-Schema)
+
 [Redux Store Shape](https://github.com/jhpremo/Artest/wiki/Redux-Store-Shape)
+
 [API docs](https://github.com/jhpremo/Artest/wiki/API-docs)
