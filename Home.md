@@ -1,4 +1,4 @@
-Welcome to the wiki for Artest a art history themed website clone of Quizlet!
+Welcome to the wiki for Artest, an art history themed website clone of Quizlet!
 
 [Feature List](https://github.com/jhpremo/Artest/wiki/Feature-List)
 
