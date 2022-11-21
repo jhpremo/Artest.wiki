@@ -4,6 +4,7 @@
                 "username": "user1",
                 "email": "a@b.com",
             },
+
             "gallarySearchResults": {
                 "totalrecordsperquery": 10,
                 "totalrecords": 9,
@@ -19,6 +20,7 @@
                     }
                 }
             },
+
             "sets": {
                 "1": {
                     "id": 1,
@@ -27,6 +29,7 @@
                     "numCards": 20
                 }
             },
+
             "setDetails": {
                 "id": 1,
                 "user_id": 1,
@@ -44,6 +47,7 @@
                     }
                 }
             },
+
             "comparisons": {
                 "1": {
                     "id": 1,
