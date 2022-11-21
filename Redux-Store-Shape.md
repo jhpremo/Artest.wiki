@@ -25,6 +25,7 @@
                 "1": {
                     "id": 1,
                     "user_id": 1,
+                    "username": "artLover6"
                     "title": "My fav paintings",
                     "numCards": 20
                 }
@@ -33,6 +34,7 @@
             "setDetails": {
                 "id": 1,
                 "user_id": 1,
+                "username": "artLover6"
                 "title": "My fav paintings",
                 "numCards": 20,
                 "cards": {
@@ -52,6 +54,7 @@
                 "1": {
                     "id": 1,
                     "user_id": 1,
+                    "username": "artLover6"
                     "title": "my comparison",
                     "workOneTitle": "mona lisa",
                     "workOneArtist": "leonardo",
