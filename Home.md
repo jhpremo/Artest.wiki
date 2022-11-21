@@ -8,4 +8,4 @@ Welcome to the wiki for Artest, an art history themed website clone of Quizlet!
 
 [Redux Store Shape](https://github.com/jhpremo/Artest/wiki/Redux-Store-Shape)
 
-[API docs](https://github.com/jhpremo/Artest/wiki/API-docs)
+[API docs (in progress)](https://github.com/jhpremo/Artest/wiki/API-docs)
