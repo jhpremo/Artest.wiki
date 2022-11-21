@@ -34,25 +34,31 @@
   * While on any page of the site:
     * I can log out of my account and be redirected to a home page.
       * So that I can easily log out to keep my information secure.
-# Search
 
-* As a user I want to be able to search artwork using a search bar
-* I can sort results by century and year
-* If I am logged in I can click a button on a art result to add it to a set or comparison
-
-# Sets
-
+# Sets and cards
+* As a non logged in user I see a random selection of sets on my home page
 * As a logged in user I can see a list of my sets on my home page and a button to create a new set
 * If I click on a set it takes me to the set page where I can click through my set cards using arrows
 * Each card has a picture of a piece of art and clicking on it flips the card to show the name, artist, and date of the piece
 * There is a section where I can add notes to each card 
 
 # Comparison
-
+* As a non logged in user I see a random selection of comparisons on my home page
 * As a logged in user I can see a list of my comparisons on the home page and a button to create a new comparison
 * If I click on a comparison it takes me to the comparison page which shows two works of art side by side
 * Below each art work is the year artist and title of the piece 
 * At the bottom there is a space for me to write notes and a comparison essay
+
+# Search sets and comparisons
+* There is a everpresent search bar on the nav bar
+* I can search for sets and comparisons that match a keyword or phrase
+* Results are shown on a search results page
+
+# Search artwork
+
+* As a user I want to be able to search artwork to add to my sets and comparisons
+* A search bar will appear on my set or comparison page when I hit the add new art work button
+* I can search the harvard gallery api for art to add to my set or comparison
 
 # Annotation
 
