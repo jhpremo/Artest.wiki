@@ -20,7 +20,7 @@
 ## 5. Art search (bonus)
 * All users can use a search bar to search through art from the Harvard gallery API
 * Logged in users can add art from the search page to their comparisons and sets
-## 6. Annotations (bonus)
+## 6. Annotations using marker.js package (bonus)
 * Owners of a set or comparison can annotate images on each card or comparison
 * Annotations can be toggled between visible and invisible 
 * Annotations are saved between sessions
