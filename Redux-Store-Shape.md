@@ -59,10 +59,12 @@
                     "workOneTitle": "mona lisa",
                     "workOneArtist": "leonardo",
                     "workOneImageUrl": "image.com/picture.jpg",
+                    "workOneDisplayDate": ""
                     "workOneMarkerObj": {},
                     "workTwoTitle": "David",
                     "workTwoArtist": "michelangelo",
                     "workTwoImageUrl": "image.com/picture2.jpg",
+                    "workTwoDisplayDate": "
                     "workTwoMarkerObj": {},
                     "comparisonText": ""
                 }
