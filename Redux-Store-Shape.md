@@ -63,7 +63,8 @@
                     "workTwoTitle": "David",
                     "workTwoArtist": "michelangelo",
                     "workTwoImageUrl": "image.com/picture2.jpg",
-                    "workTwoMarkerObj": {}
+                    "workTwoMarkerObj": {},
+                    "comparisonText": ""
                 }
             }
         }
